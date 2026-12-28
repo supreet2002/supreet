@@ -1,0 +1,9 @@
+id,scenario,steps,expected_result,status,actual_result,evidence
+AQ-01,ADB connection,Enable USB debugging and authorize computer then run adb devices,Selected device appears with state device,NOT RUN,,
+AQ-02,Device details,Run collector with selected device serial,Report includes Android version and model,NOT RUN,,
+AQ-03,App smoke test,Open your chosen app then navigate back and reopen,App opens without visible crash,NOT RUN,,
+AQ-04,Rotation,Rotate device while using chosen app,Layout remains usable and state follows app requirements,NOT RUN,,
+AQ-05,Background and resume,Background chosen app then return,App resumes with expected state,NOT RUN,,
+AQ-06,Wi-Fi transition,Switch Wi-Fi off and on manually on your own device,Record app response and recovery against its requirements,NOT RUN,,
+AQ-07,Airplane mode recovery,Enable airplane mode then disable it manually,Record connectivity recovery and app messaging,NOT RUN,,
+AQ-08,Log evidence,Reproduce an observed issue then run collector,Timestamped logs and reproducible steps available for triage,NOT RUN,,
